@@ -1,0 +1,35 @@
+/* Custom CSS for Additional Fine-Tuning */
+
+/* Glassmorphism focus states */
+input:focus, textarea:focus {
+    outline: none;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+    border-color: rgba(59, 130, 246, 0.5) !important;
+}
+
+/* Smooth selection color */
+::selection {
+    background: rgba(59, 130, 246, 0.3);
+    color: #fff;
+}
+
+/* Floating animation variations */
+@keyframes float-slow {
+    0%, 100% { transform: translateY(0) rotate(0); }
+    50% { transform: translateY(-30px) rotate(5deg); }
+}
+
+.animate-float-slow {
+    animation: float-slow 10s ease-in-out infinite;
+}
+
+/* Glow effect for cards */
+.glow-on-hover:hover {
+    box-shadow: 0 0 30px rgba(59, 130, 246, 0.3);
+}
+
+/* Text stroke for futuristic feel (optional) */
+.text-stroke {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+    color: transparent;
+}
